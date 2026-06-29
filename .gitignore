@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL support
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data and Heavy Weights (Optional: Commit weights if < 10MB, but ignore large data arrays)
+data/*.download
+.pytest_cache/
+.streamlit/config.toml
+.DS_Store
